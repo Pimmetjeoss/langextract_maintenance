@@ -1,0 +1,58 @@
+Fa
+
+ity Maintenance Report Template
+Company
+
+Report Title: Facility Maintenance Report
+Reporting Period: [Date/Week/Month]
+Prepared by: [Your Name]
+
+Date: [Date]
+
+1. Overview
+
+Provide a summary of the facility maintenance activities completed during the
+reporting period.
+
+2. Maintenance Summary
+
+Task Date
+
+byeeted Remarks
+
+Task [Date
+1
+
+[Staff Name] {comment
+
+Task [Date {comment
+]
+
+2 [Staff Name]
+3. Outstanding Issues
+
+List any maintenance tasks that are pending or require further action.
+4. Equipment Status
+
+Equipmen Conditio Action
+t n Required
+
+Equipment [Conditio
+
+1 n] [Action]
+
+Equipment [Conditio
+2 n]
+
+5. Safety Concerns
+
+[Action]
+
+Identify any safety hazards or concerns encountered during the maintenance
+period.
+
+6. Recommendations
+Provide recommendations for improving facility management and maintenance.
+7. Conclusion
+
+Summarize the key takeawavs from the maintenance report.

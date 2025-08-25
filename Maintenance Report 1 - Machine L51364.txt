@@ -1,0 +1,27 @@
+Company: Industrial Systems B.V.
+Report Title: Facility Maintenance Report
+Reporting Period: Week 42, 2024
+Prepared by: John de Vries
+Date: October 21, 2024
+
+1. Overview
+Emergency maintenance performed on production line machine L51364 following unexpected shutdown.
+
+2. Maintenance Summary
+Task: Emergency repair L51364 | Date: Oct 19 | Completed by: Team A | Remarks: Motor failure detected
+
+3. Outstanding Issues
+- Vibration monitoring system requires calibration
+- Secondary cooling pump showing wear signs
+
+4. Equipment Status
+Equipment L51364 | Condition: Operational after repair | Action Required: Monitor closely
+
+5. Safety Concerns
+Oil leak near motor housing created slip hazard. Area cleaned and marked.
+
+6. Detailed Findings
+Machine L51364 experienced catastrophic motor bearing failure at 14:32. Root cause analysis revealed inadequate lubrication due to blocked oil feed line. The blockage was caused by contamination from deteriorated seal material. Replaced motor bearings, oil pump, and all seals. The conveyor belt was also damaged during the failure and required replacement. Machine was down for 6 hours.
+
+7. Conclusion
+Machine restored to operation. Implement weekly lubrication checks.
